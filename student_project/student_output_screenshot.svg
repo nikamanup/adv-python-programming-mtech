@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480">
+<rect width="900" height="480" fill="#f4f6f8"/>
+<rect x="20" y="20" width="860" height="70" rx="8" fill="#315f8c"/>
+<text x="45" y="65" fill="white" font-family="Arial" font-size="28" font-weight="bold">Student Management System</text>
+<rect x="20" y="110" width="860" height="110" fill="white" stroke="#b8c2cc"/>
+<g fill="#263238" font-family="Arial" font-size="16"><text x="40" y="140">Roll No</text><text x="210" y="140">Name</text><text x="380" y="140">Course</text><text x="550" y="140">Email</text><text x="735" y="140">Phone</text><text x="40" y="195">[Add Student]   [Update Selected]   [Delete Selected]   [Clear Form]</text></g>
+<rect x="20" y="245" width="860" height="190" fill="white" stroke="#b8c2cc"/>
+<g fill="#263238" font-family="Arial" font-size="16"><text x="40" y="275">ID</text><text x="90" y="275">Roll No</text><text x="190" y="275">Name</text><text x="330" y="275">Course</text><text x="470" y="275">Email</text><text x="700" y="275">Phone</text><text x="40" y="320">1</text><text x="90" y="320">S001</text><text x="190" y="320">Anita</text><text x="330" y="320">Python</text><text x="470" y="320">anita@example.com</text><text x="700" y="320">9999999999</text></g>
+</svg>

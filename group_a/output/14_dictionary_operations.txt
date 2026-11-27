@@ -1,0 +1,6 @@
+Original dictionary: {'name': 'Anup', 'course': 'Python', 'marks': 85}
+Updated dictionary: {'name': 'Anup', 'course': 'Python', 'marks': 90, 'city': 'Pune'}
+name: Anup
+course: Python
+marks: 90
+city: Pune

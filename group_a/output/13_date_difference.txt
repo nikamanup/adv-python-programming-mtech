@@ -1,0 +1,1 @@
+Enter first date (YYYY-MM-DD): Enter second date (YYYY-MM-DD): Number of days between dates: 14

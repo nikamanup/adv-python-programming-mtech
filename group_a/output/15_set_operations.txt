@@ -1,0 +1,6 @@
+First set: {1, 2, 3, 4, 5}
+Second set: {4, 5, 6, 7, 8}
+Union: {1, 2, 3, 4, 5, 6, 7, 8}
+Intersection: {4, 5}
+First minus second: {1, 2, 3}
+Second minus first: {8, 6, 7}

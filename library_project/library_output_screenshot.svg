@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480">
+<rect width="900" height="480" fill="#202124"/>
+<text x="28" y="42" fill="#8ab4f8" font-family="monospace" font-size="22">Library Management System</text>
+<g fill="#f1f3f4" font-family="monospace" font-size="18">
+<text x="28" y="85">=== CENTRAL LIBRARY ===</text>
+<text x="28" y="120">1. List all books</text><text x="28" y="150">2. List available books</text>
+<text x="28" y="180">5. Issue a book</text><text x="28" y="210">6. Return a book</text>
+<text x="28" y="240">0. Exit</text><text x="28" y="280">Choose an option: 1</text>
+<text x="28" y="330">Books:</text><text x="45" y="365">B1: Python Programming by R. Sharma (Available)</text>
+<text x="45" y="400">B2: Clean Code by R. Martin (Available)</text>
+</g></svg>

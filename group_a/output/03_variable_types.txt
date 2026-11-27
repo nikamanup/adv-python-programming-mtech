@@ -1,0 +1,22 @@
+Values and their types
+----------------------------------------------------------------------
+Age                      Value: 25                   Type: int
+Price                    Value: 49.99                Type: float
+Name                     Value: Anup                 Type: str
+Message                  Value: Hello, Anup          Type: str
+Is student               Value: True                 Type: bool
+Address                  Value: None                 Type: NoneType
+Age as string            Value: 25                   Type: str
+Price as integer         Value: 49                   Type: int
+
+Arithmetic results
+----------------------------------------------------------------------
+Age + 5                  Value: 30                   Type: int
+Age * 2                  Value: 50                   Type: int
+Age / 2                  Value: 12.5                 Type: float
+Age % 2                  Value: 1                    Type: int
+
+Comparison results
+----------------------------------------------------------------------
+Age >= 18                Value: True                 Type: bool
+Age < 30                 Value: True                 Type: bool
