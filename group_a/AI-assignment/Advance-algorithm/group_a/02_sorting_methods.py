@@ -3,6 +3,10 @@
 # e) Heap sort    f) Radix sort      g) Binary tree sort
 # Every function returns a new sorted list and leaves the input list unchanged.
 
+import sys
+
+sys.setrecursionlimit(10_000)   # recursive versions need one call per element on large / already-sorted input
+
 
 # ---------------- a) Bubble Sort ----------------
 def bubble_sort(data):

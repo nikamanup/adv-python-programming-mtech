@@ -1,6 +1,10 @@
 # Searching Methods: Linear Search and Binary Search
 # Each method is written in two ways: non-recursive (iterative) and recursive.
 
+import sys
+
+sys.setrecursionlimit(10_000)   # recursive versions need one call per element on large / already-sorted input
+
 
 # ---------------- Linear Search ----------------
 

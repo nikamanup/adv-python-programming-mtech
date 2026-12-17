@@ -304,6 +304,11 @@ class SortVisualizer:
             arr, roles, msg = next(self.steps)
         except StopIteration:
             self.running = False
+            if self.array != sorted(self.array):  # e.g. Radix Sort refused negative numbers
+                self.draw(self.array, {})
+                self.message.config(text="Radix Sort needs non-negative numbers. "
+                                         "Remove the negative values or choose another algorithm.")
+                return False
             self.draw(self.array, dict.fromkeys(range(len(self.array)), "sorted"))
             self.message.config(text=f"Done in {self.step_count} steps. Sorted: {self.array}")
             return False

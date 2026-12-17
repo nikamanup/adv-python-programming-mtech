@@ -3,6 +3,10 @@
 # b) Search for a key element in the binary search tree
 # c) Delete an element from the binary search tree
 
+import sys
+
+sys.setrecursionlimit(10_000)   # recursive versions need one call per element on large / already-sorted input
+
 
 class Node:
     def __init__(self, key):

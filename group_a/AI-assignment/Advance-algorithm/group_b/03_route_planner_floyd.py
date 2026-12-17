@@ -6,6 +6,7 @@
 #   landmarks on the map) and the shortest route is highlighted step by step.
 # * You can add your own road or close (remove) a road; paths are recomputed.
 
+import math
 import tkinter as tk
 from tkinter import messagebox, ttk
 
@@ -255,6 +256,8 @@ class RoutePlanner:
         a, b = self.road_a.get(), self.road_b.get()
         try:
             w = float(self.road_w.get())
+            if not math.isfinite(w):              # reject "nan" / "inf"
+                raise ValueError
             w = int(w) if w.is_integer() else w
         except ValueError:
             messagebox.showerror("Invalid", "Enter a numeric distance")
